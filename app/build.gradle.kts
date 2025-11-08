@@ -76,8 +76,8 @@ dependencies {
     implementation("androidx.camera:camera-lifecycle:1.3.4")
     implementation("androidx.camera:camera-view:1.3.4")
 
-    // ML Kit Text Recognition - le cœur du projet !
-    implementation("com.google.mlkit:text-recognition:16.0.0")
+    // TODO: Add ML Kit Text Recognition dependency here
+    // implementation("com.google.mlkit:text-recognition:16.0.0")
 
     // Permissions Accompanist - pour gérer les permissions facilement
     implementation("com.google.accompanist:accompanist-permissions:0.32.0")

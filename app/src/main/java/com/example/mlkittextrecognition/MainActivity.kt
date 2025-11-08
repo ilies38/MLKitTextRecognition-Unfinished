@@ -11,28 +11,28 @@ import com.example.mlkittextrecognition.nav.AppNavigation
 import com.example.mlkittextrecognition.ui.theme.MLKitTextRecognitionTheme
 
 /**
- * MainActivity - Point d'entrée de l'application
+ * MainActivity - Application entry point
  *
- * Cette activité:
- * 1. Hérite de ComponentActivity (requis pour Compose)
- * 2. Configure le thème Material3
- * 3. Lance le système de navigation
+ * This activity:
+ * 1. Inherits from ComponentActivity (required for Compose)
+ * 2. Configures Material3 theme
+ * 3. Launches navigation system
  */
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        // setContent {} remplace setContentView() en Compose
+        // setContent {} replaces setContentView() in Compose
         setContent {
-            // Applique le thème personnalisé de l'app
+            // Apply app's custom theme
             MLKitTextRecognitionTheme {
-                // Surface = conteneur de base avec couleur de fond
+                // Surface = base container with background color
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
                 ) {
-                    // Lance le système de navigation
-                    // AppNavigation gère les transitions entre écrans
+                    // Launch navigation system
+                    // AppNavigation manages transitions between screens
                     AppNavigation()
                 }
             }
